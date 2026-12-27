@@ -2,11 +2,11 @@
 
 Information Systems student at CEFET-RJ (Rio de Janeiro, expected Jun 2028) and IT intern at Qualidados. I build back-end services in Java and Spring Boot and automate data work with Python and Power BI.
 
-**Open to junior backend/data roles, remote or in Denmark.** Long-term goal: move into product ownership.
+**Open to software development internships, junior developer roles and Product Owner internships, remote or in Denmark.** Long-term goal: move into product ownership.
 
 ## Stack
 
-Java, Spring Boot, Python, TypeScript, SQL (PostgreSQL, MySQL), Docker, Git, JUnit 5, Mockito, Power BI.
+Java, Spring Boot, Python, TypeScript, SQL (PostgreSQL, MySQL), Docker, Git, JUnit 5, Mockito, Power BI. Linux is my daily environment.
 
 ## Featured projects
 
